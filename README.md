@@ -180,3 +180,4 @@ python3 -m unittest discover -s tests
 5. Start `--lan` on the office server, schedule backups, and test one restore.
 6. Decide where API credentials live (task CM-108): Encrypted keys here, or a dedicated secrets manager. The workbook's Credentials sheet is currently blank apart from API names; keep it that way, and restrict the old workbook, which holds vendor phone numbers and emails.
 # company-tracker
+# company-tracker
