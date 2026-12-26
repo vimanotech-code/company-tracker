@@ -1,0 +1,9 @@
+Enterprise features not built yet
+Two-factor sign-in and single sign-on
+Password history and a self-service reset
+Encryption of the database and backups
+High availability, with more than one server
+Monitoring and alerts
+Email notifications
+Billing and sign-up
+Data export and deletion per organisation, and a restore for one organisation
